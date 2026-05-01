@@ -1,0 +1,37 @@
+body {
+  background-color: darkorange;
+}
+
+.head {
+  color: darkblue;
+}
+
+#bglime {
+  background-color: lime;
+}
+
+.red {
+  color: red
+}
+
+p {
+  color: white;
+}
+
+#para {
+  color: green;
+}
+
+#para .highlight{
+  color: black;
+  font-size: 1.25em;
+}
+
+/* First "here" */
+ul li:nth-child(1) a {
+  background-color: yellow;
+}
+
+ul li:nth-child(2) a {
+  background-color: purple;
+}
