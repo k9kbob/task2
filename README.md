@@ -21,3 +21,4 @@ style.css styled the webpage with type selectors, id selectors, class selectors,
 
 How to Run: Simply open the index.html in any modern web browser. OR 
 press 'control' + 'left click' on this link:
+https://k9kbob.github.io/Laundry-Mart/
